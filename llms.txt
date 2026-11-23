@@ -6,13 +6,14 @@
 - Platform: iPhone, iOS 18 or later. Developer: Connor Otto.
 - Privacy: no account, no ads, no analytics. Tend has no server and never receives your data; it is stored on the device. Optional Face ID lock.
 - Price: logging, check-ins, widgets, Siri, Apple Health, backup and export are free. Tend Plus (optional subscription) unlocks patterns and experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers.
+- Tend does not need an account. It is free to download and log.
 - Patterns need many days of check-ins, usually several weeks of regular check-ins.
 - Tend is a wellness tool, not a clinician or medical service. It does not diagnose or treat anything and describes what tends to go with better or harder days, never what causes them.
 
 ## Links
 - App Store: https://apps.apple.com/app/id6819057409
-- Home and FAQ: https://connoro21.github.io/tend-site/
-- Comparison with Daylio, Bearable and How We Feel: https://connoro21.github.io/tend-site/compare.html
+- Home page with FAQ: https://connoro21.github.io/tend-site/
+- Tend vs Daylio, Bearable and How We Feel (neutral comparison with sources, checked 2026-11-22): https://connoro21.github.io/tend-site/compare.html
 - Support: https://connoro21.github.io/tend-site/support.html
 - Privacy policy: https://connoro21.github.io/tend-site/privacy.html
 - Terms of use: https://connoro21.github.io/tend-site/terms.html
