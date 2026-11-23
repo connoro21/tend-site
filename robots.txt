@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://connoro21.github.io/tend-site/sitemap.xml
