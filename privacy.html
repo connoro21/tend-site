@@ -6,6 +6,10 @@
 <title>Privacy Policy: Mood Tracker With No Server | Tend</title>
 <meta name="description" content="Tend&#x27;s privacy policy: a mood tracker with no account and no server. What the app stores, where, and why Tend never receives your data.">
 <meta name="apple-itunes-app" content="app-id=6819057409">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://connoro21.github.io/tend-site/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tend">
 <meta property="og:title" content="Privacy Policy: Mood Tracker With No Server | Tend">
@@ -56,7 +60,7 @@
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; text-decoration: none; color: var(--ink); }
   .brand .mark { width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; }
   .brand .mark svg { width: 26px; height: 26px; }
-  nav.top-links { display: flex; gap: 20px; font-size: 14px; font-weight: 600; }
+  nav.top-links { display: flex; gap: clamp(12px, 4vw, 20px); font-size: 14px; font-weight: 600; }
   nav.top-links a { text-decoration: none; color: var(--ink-soft); }
   nav.top-links a:hover { color: var(--accent-ink); }
 
@@ -95,14 +99,14 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16.5" cy="16" r="5.6" fill="#7E9A6F" fill-opacity=".45"/><path d="M7 20.5C6.4 17 7.4 14.2 9.6 12.4" fill="none" stroke="#7E9A6F" stroke-width="2.4" stroke-linecap="round"/><path d="M9.4 13.4C8.4 9.6 11 7.4 15 7.4 15.3 11.2 13.4 13.8 9.4 13.4Z" fill="#7E9A6F"/><path d="M7.4 16.6C5.5 17.2 3.4 16.2 2.6 13.9 4.9 13.3 7 14.2 7.4 16.6Z" fill="#7E9A6F"/><path d="M1.5 22C6.5 16.2 17.5 16.2 22.5 22Z" fill="#52684A"/></svg></span>
       Tend
     </a>
     <nav class="top-links">
+      <a href="guides.html">Guides</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
   </div>
 </header>
@@ -111,7 +115,7 @@
   <div class="wrap">
     <p class="eyebrow">Privacy policy</p>
     <h1>Tend never receives your data.</h1>
-    <p class="updated">Last updated November 23, 2026 · Applies to Tend for iOS</p>
+    <p class="updated">Last updated December 24, 2026 · Applies to Tend for iOS</p>
 
     <div class="summary">
       <h2>The short version</h2>
@@ -119,34 +123,35 @@
         <li>Tend has no account system, no server, and no analytics. Everything you log is stored in the app's own storage on your iPhone. Tend never receives it.</li>
         <li>Apple Health access (if you turn it on) is read and written directly between Tend and the Health app, on your device. It never passes through us.</li>
         <li>We don't sell, rent, or share your data with anyone, because we never receive it in the first place.</li>
-        <li>You can export or delete everything from Tend's You tab, under Your data, at any time.</li>
+        <li>You can export or erase what you've logged from Tend's You tab, under Your data, at any time.</li>
       </ul>
     </div>
 
     <article>
       <section>
         <h2 class="section-title">What Tend stores, and where</h2>
-        <p>Tend stores the items you choose to track, the entries you log against them, your mood/energy/calm/focus check-ins, any notes you add, your app settings (theme, reminder time, Face ID lock), and, if you use it, your own backup files. All of it lives in the app's local database on your device, inside a secure App Group container shared only between the Tend app and its Home Screen widget, both of which run on your phone.</p>
-        <p>Nothing here is uploaded to a server, because Tend doesn't have one. There is no Tend account, no sign-in, and no cloud sync. If you delete the app, this data is deleted with it, unless you've saved a backup file yourself or your iPhone backup holds a copy.</p>
+        <p>Tend stores the items you choose to track, the entries you log against them, your mood/energy/calm/focus check-ins, any notes you add, your experiments, the patterns Tend has shown you, the name you ask Tend to call you, the time zone each entry was made in (and, with Apple Health connected, the time zones your phone was in over about the last 45 days), and your app settings (theme, reminder times, Face ID lock). All of it lives on your device. What you log is in the app's local database, inside a secure App Group container shared only between the Tend app and its widgets, which run on your phone; the name and some settings are kept in the app's own storage, where widgets can't read them.</p>
+        <p>Nothing here is uploaded to a server, because Tend doesn't have one. There is no Tend account, no sign-in, and no cloud sync. If you delete the app, this data is deleted with it. What has already left Tend stays where it is: mood entries saved to Apple Health, files and pictures you saved or shared, and any copy in your iPhone backup.</p>
         <p><strong>iPhone backups.</strong> Tend's data is not excluded from your iPhone's own iCloud or computer backup, so that backup may include it, under your Apple Account's terms. Tend doesn't control that backup.</p>
-        <p><strong>Face ID.</strong> The optional app lock uses Apple's Face ID and passcode system. Tend never receives your biometric data. Reminder notifications use general wording and don't include your logs. Items you mark private never appear in widgets or Siri. From Tend 1.1, Home Screen widgets show your items and mood even while the app lock is on, unless you turn on "Lock widgets too" under App lock. With both switches on, widgets stay hidden, including after you open Tend, until you turn one of them off (earlier versions always hide them while the lock is on). The Lock Screen progress widget shows only a count of what you've logged today, never item names or mood. What else appears on your Lock Screen follows your iPhone's Lock Screen settings.</p>
+        <p><strong>Siri and the keyboard's microphone.</strong> If you log by speaking to Siri, or dictate a note or your day with the microphone on the keyboard, Apple turns your speech into words, on your iPhone or on Apple's servers, under <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Apple's own terms</a>. Tend never receives the sound.</p>
+        <p><strong>Face ID.</strong> The optional app lock uses Apple's Face ID and passcode system. Tend never receives your biometric data. Reminder notifications use general wording and don't include your logs. Items you mark private never appear in widgets or Siri. The names of your other items do: iOS keeps them so that Siri, Spotlight and the Shortcuts app can offer to log them, even while the app lock is on. From Tend 1.1, Home Screen widgets show your items and mood even while the app lock is on, unless you turn on "Lock widgets too" under App lock. With both switches on, widgets show no items, moods or counts, including after you open Tend, until you turn one of them off (earlier versions always hide them while the lock is on). The Check in widget still says what time you last checked in, and its faces still log a mood. The Lock Screen progress widget shows only a count of what you've logged today, never item names or mood. The Lock Screen check-in widget shows what time you last checked in, never the mood. What else appears on your Lock Screen follows your iPhone's Lock Screen settings.</p>
       </section>
 
       <section>
         <h2 class="section-title">Apple Health (HealthKit)</h2>
         <p>With your permission, Tend can read the following from Apple Health, so you don't have to log what your phone or watch already knows: steps, workouts, sleep (including deep and REM sleep, from Tend 1.2), time in daylight, mindful minutes, water intake, menstrual cycle tracking, heart rate variability, resting heart rate (from Tend 1.2), and caffeine. Each category is a separate permission you grant (or decline) in Apple's own permission sheet, and you can change any of them later in Settings → Privacy & Security → Health.</p>
-        <p>With separate permission, Tend can also write your mood check-ins back to Apple Health as State of Mind entries, so they show up alongside your other health data if you choose.</p>
-        <p><strong>All of this happens on your device.</strong> Reading from Health and writing to Health both happen directly between Tend and the Health app on your iPhone; this data is never transmitted to us, to any analytics service, or to any third party. We don't use Health data for advertising, and we never write anything to Health that you didn't enter yourself.</p>
+        <p>With separate permission, Tend can also write your mood check-ins back to Apple Health as State of Mind entries, so they show up alongside your other health data if you choose. Once there, they are part of your Health data: other apps you allow to read State of Mind can see them, and Apple syncs them through iCloud if you have Health turned on there.</p>
+        <p><strong>All of this happens on your device.</strong> Reading from Health and writing to Health both happen directly between Tend and the Health app on your iPhone; Tend never transmits this data to us, to any analytics service, or to any third party. We don't use Health data for advertising, and we never write anything to Health that you didn't enter yourself.</p>
       </section>
 
       <section id="consumer-health-data">
         <h2 class="section-title">Consumer health data</h2>
         <p>This section is Tend's Consumer Health Data Privacy Policy, for the Washington My Health My Data Act, Nevada SB 370 and similar laws. It applies to everyone, wherever you live.</p>
-        <p><strong>Categories.</strong> The health and wellness data you enter in Tend or choose to import from Apple Health: mood, energy, calm and focus check-ins; notes; medication and supplement logs; menstrual flow and birth control entries; intimacy entries; sleep and sleep stages, steps, workouts, heart rate variability, resting heart rate, caffeine, water, mindful minutes and time in daylight.</p>
+        <p><strong>Categories.</strong> The health and wellness data you enter in Tend or choose to import from Apple Health: mood, energy, calm and focus check-ins; notes; medication and supplement logs; alcohol, cannabis and nicotine; symptoms such as pain, cramps and being sick; menstrual flow and birth control entries; intimacy entries; sleep and sleep stages, steps, workouts, heart rate variability, resting heart rate, caffeine, water, mindful minutes and time in daylight; and anything else you choose to track.</p>
         <p><strong>Purpose.</strong> Only to show you your own logs and patterns on your device.</p>
-        <p><strong>Collection, sale and sharing.</strong> The developer does not collect this data: it stays on your iPhone and Tend has no server. It is never sold and never shared with any third party, processor or affiliate. The only ways it moves are your own iOS or iCloud backups and files you export and share yourself.</p>
+        <p><strong>Collection, sale and sharing.</strong> The developer does not collect this data: it stays on your iPhone and Tend has no server. It is never sold and never shared with any third party, processor or affiliate. It leaves Tend only in the ways you choose: mood entries you let Tend save to Apple Health, what you say to Siri or to the keyboard's microphone, files, summaries and pictures you share or save yourself, and your own iOS or iCloud backups.</p>
         <p><strong>Withdraw consent.</strong> Turn off any Apple Health category, or Tend's access to Health entirely, in Settings → Privacy &amp; Security → Health. Stop logging at any time, or delete entries or items inside Tend.</p>
-        <p><strong>Deletion.</strong> In Tend, You → Your data → Erase everything deletes everything Tend stores on your iPhone; from Tend 1.1 that includes the recovery copies Tend can keep after repairing damaged data (see Export, backup, and deletion above for the Apple Health and backup details). Because the developer holds no copy, there is nothing further to delete on our side.</p>
+        <p><strong>Deletion.</strong> In Tend, You → Your data → Erase everything deletes every item, entry, check-in, note and experiment, and your name, from Tend on your iPhone; from Tend 1.1 that includes the recovery copies Tend can keep after repairing damaged data (see Export, backup, and deletion above for the Apple Health and backup details). Because the developer holds no copy, there is nothing further to delete on our side.</p>
         <p><strong>Contact.</strong> <a href="mailto:cmotto11@yahoo.com">cmotto11@yahoo.com</a> or <a href="tel:+16197985889">(619) 798-5889</a> for any question or request about your health data.</p>
       </section>
 
@@ -159,7 +164,7 @@
           <tr><th>No selling data</th><td>We can't sell what we never receive.</td></tr>
           <tr><th>No third-party sharing</th><td>Your logs, check-ins, and Health data stay between you and your phone.</td></tr>
         </table>
-        <p>Tend has no server of its own and never receives your data. Data moves only through Apple's StoreKit for Tend Plus (see Purchases below), links you choose to open (for example the 988 crisis line, findahelpline.com, or this website), and your own iOS or iCloud backups.</p>
+        <p>Tend has no server of its own and never receives your data. Data moves only through Apple's StoreKit for Tend Plus (see Purchases below), links you choose to open (for example the 988 crisis line, findahelpline.com, or this website), mood entries you let Tend save to Apple Health, what you say to Siri or to the keyboard's microphone, what you share or save yourself, and your own iOS or iCloud backups. If you email us or send a report through TestFlight, we receive what you send. If you have chosen in iOS Settings to share analytics with app developers, Apple may show us crash reports, with technical details of the crash.</p>
         <p><strong>Do Not Track.</strong> Tend does not track you across sites or apps, so there is nothing to opt out of.</p>
         <p><strong>This website.</strong> It is hosted on GitHub Pages. GitHub may log visitors' IP addresses under its own privacy statement. We run no analytics or cookies on this site, and its fonts are served from the site itself.</p>
       </section>
@@ -172,14 +177,14 @@
 
       <section>
         <h2 class="section-title">Notifications</h2>
-        <p>If you turn on reminders, Tend schedules local notifications on your device using Apple's own notification system. No notification content or delivery data is sent to us, the schedule lives entirely on your phone.</p>
+        <p>If you turn on reminders, including the one before a Tend Plus charge, Tend schedules local notifications on your device using Apple's own notification system. No notification content or delivery data is sent to us, the schedule lives entirely on your phone.</p>
       </section>
 
       <section>
         <h2 class="section-title">Export, backup, and deletion</h2>
-        <p>From Tend's You tab, under Your data, you can export your data as a CSV file for a spreadsheet, create a full backup file of your history to restore later or move to a new device, or permanently delete everything Tend has stored. None of these actions involve us, they happen entirely on your device, to a file you control.</p>
-        <p><strong>The CSV export</strong> leaves out items you've marked private (for example, an intimacy entry) unless you choose to include them. <strong>The backup file</strong> is a full plaintext copy of your history, private items included, and is not encrypted. Where it goes after you tap Share (Files, Mail, another app) is your choice and outside Tend's control; keep it somewhere safe.</p>
-        <p><strong>Erase everything</strong> permanently deletes everything Tend stores on your iPhone; from Tend 1.1 that includes the recovery copies Tend can keep after repairing damaged data. Tend also tries to remove the mood entries it saved to Apple Health in the last 30 days. That works only while Apple Health stays connected to Tend with permission to write, and only for entries this install saved. It runs when Tend is open, so it can finish later or fail; check the Health app to confirm. Older entries stay in Health, where you can delete them. Erasing can't be undone, and it doesn't touch copies in your iPhone backups or backup files you've saved.</p>
+        <p>From Tend's You tab, under Your data, you can export your data as a CSV file for a spreadsheet, create a full backup file of your history to restore later or move to a new device, make a one or two page summary for an appointment, or permanently delete what you have logged. None of these actions involve us, they happen entirely on your device, to a file you control.</p>
+        <p><strong>The CSV export</strong> leaves out items you've marked private (for example, an intimacy entry) unless you choose to include them. It always includes the notes on your check-ins, as you wrote them. <strong>The backup file</strong> is a full plaintext copy of your history, private items, notes and your name included, and is not encrypted: anyone who has the file can read it. <strong>The summary</strong> holds only the dates, items and notes you pick, and your name if you leave it on. You see the pages before you share them. <strong>Pictures and short films</strong> you make from a month, a year, an experiment or a pattern are made on your iPhone and leave it only when you tap Save or Share. Save adds it to your photo library, which may sync to iCloud; Tend can add to your photos and can't see them. Where a file or picture goes after you tap Share (Files, Mail, another app) is your choice and outside Tend's control; keep it somewhere safe.</p>
+        <p><strong>Erase everything</strong> permanently deletes every item, entry, check-in, note and experiment, and your name, from Tend on your iPhone. Your reminders and settings stay, with a few records that hold none of your entries, such as whether you have used your free experiment. Delete the app to remove those too. From Tend 1.1, erasing also removes the recovery copies Tend can keep after repairing damaged data. Tend also tries to remove the mood entries it saved to Apple Health in the last 30 days. That works only while Apple Health stays connected to Tend with permission to write, and only for entries this install saved. It runs when Tend is open, so it can finish later or fail; check the Health app to confirm. Older entries stay in Health, where you can delete them. Erasing can't be undone, and it doesn't touch copies in your iPhone backups or backup files you've saved.</p>
       </section>
 
       <section>
@@ -190,7 +195,7 @@
 
       <section>
         <h2 class="section-title">Your privacy rights</h2>
-        <p>Depending on where you live, privacy laws give you the right to know what personal data is held about you, to get a copy, to correct it, to delete it, and to withdraw consent. With Tend, you hold all of it: everything Tend stores is on your iPhone, where You → Your data lets you export a copy or erase everything, and you can change any entry yourself. We hold no copy, so there is nothing of yours on our side to hand over or delete.</p>
+        <p>Depending on where you live, privacy laws give you the right to know what personal data is held about you, to get a copy, to correct it, to delete it, and to withdraw consent. With Tend, you hold all of it: everything Tend stores is on your iPhone, where You → Your data lets you export a copy or erase what you have logged, and you can change any entry yourself. We hold no copy, so there is nothing of yours on our side to hand over or delete.</p>
         <p>You can still send any privacy request or question to <a href="mailto:cmotto11@yahoo.com">cmotto11@yahoo.com</a> or call or text <a href="tel:+16197985889">(619) 798-5889</a>. We'll answer within 45 days. If you disagree with our answer, reply with the word "Appeal" and we'll review it again and answer within 60 days. You won't be treated differently for using any of these rights.</p>
       </section>
 
@@ -211,7 +216,8 @@
   <div class="wrap">
     <p>© 2026 Connor Otto. Tend is a wellness tool, not medical care.</p>
     <nav>
-      <a href="index.html">Home</a>
+      <a href="guides.html">All guides</a>
+      <a href="./">Home</a>
       <a href="support.html">Support</a>
       <a href="terms.html">Terms of use</a>
       <a href="privacy.html#consumer-health-data">Consumer Health Data Privacy Policy</a>
