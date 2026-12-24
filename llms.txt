@@ -17,6 +17,11 @@
 - How to track your mood, a practical guide (what to rate, when, how long to wait, what research shows): https://connoro21.github.io/tend-site/how-to-track-your-mood.html
 - Mood tracker vs mood journal, which to use: https://connoro21.github.io/tend-site/mood-tracker-vs-mood-journal.html
 - Does mood tracking help? A plain look at the research and its limits: https://connoro21.github.io/tend-site/does-mood-tracking-help.html
+- How often do habit apps find patterns that aren't there? A simulation of simple pattern rules on random data, with code. It tests rules, not apps: https://connoro21.github.io/tend-site/false-patterns.html
+- Mood and energy tracker: why to rate both, and how: https://connoro21.github.io/tend-site/mood-and-energy-tracker.html
+- Printable 30-day mood and energy chart: https://connoro21.github.io/tend-site/mood-and-energy-chart.html
+- What to show your doctor or therapist about your mood, not medical advice: https://connoro21.github.io/tend-site/what-to-show-your-doctor.html
+- Printable one-page sheet for an appointment: https://connoro21.github.io/tend-site/appointment-page.html
 - Support: https://connoro21.github.io/tend-site/support.html
 - Privacy policy: https://connoro21.github.io/tend-site/privacy.html
 - Terms of use: https://connoro21.github.io/tend-site/terms.html

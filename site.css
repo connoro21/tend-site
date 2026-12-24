@@ -1,0 +1,59 @@
+/* Shared by the 1.3-look pages. Colors: Cream (light) and Coal (dark), from the app. */
+@font-face { font-family:"Newsreader"; font-weight:400; font-style:normal; font-display:swap; src:url("fonts/Newsreader-Regular.woff2") format("woff2"); }
+@font-face { font-family:"Newsreader"; font-weight:400; font-style:italic; font-display:swap; src:url("fonts/Newsreader-Italic.woff2") format("woff2"); }
+@font-face { font-family:"Plus Jakarta Sans"; font-weight:400; font-style:normal; font-display:swap; src:url("fonts/PlusJakartaSans-Regular.woff2") format("woff2"); }
+@font-face { font-family:"Plus Jakarta Sans"; font-weight:600; font-style:normal; font-display:swap; src:url("fonts/PlusJakartaSans-SemiBold.woff2") format("woff2"); }
+:root {
+  color-scheme: light dark;
+  --paper:#EFE7D6; --card:#FEF7EB; --ink:#262321; --soft:#595249; --mute:#6B635B;
+  --acc:#7E9A6F; --accs:#DCE3D5; --afg:#161512; --aink:#52684A;
+  --rule:rgba(38,35,33,.12); --fill:rgba(38,35,33,.07);
+  --sky:#DDDCC4; --hill2:#E1E1CD; --hill1:#D0D5BD; --danger:#C0392B;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper:#100F0D; --card:#24211C; --ink:#EFE9DC; --soft:#A89E8A; --mute:#90897B;
+    --acc:#88A57A; --accs:#2C3227; --afg:#161512; --aink:#A3BF95;
+    --rule:rgba(239,233,220,.14); --fill:rgba(239,233,220,.10);
+    --sky:#191B15; --hill2:#1C2019; --hill1:#262D22; --danger:#E5776A;
+  }
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 17px/1.6 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif; -webkit-font-smoothing:antialiased; overflow-wrap:break-word; }
+a { color:var(--aink); text-underline-offset:3px; }
+:focus-visible { outline:3px solid var(--aink); outline-offset:3px; }
+.wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+header.top { padding:16px 0; }
+header.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:600; text-decoration:none; color:var(--ink); min-height:44px; }
+.brand svg { width:28px; height:28px; }
+header.top nav a { color:var(--soft); text-decoration:none; font-size:15px; display:inline-flex; align-items:center; min-height:44px; margin-left:18px; }
+main { padding:36px 0 56px; }
+h1,h2 { font-family:"Newsreader",Georgia,serif; font-weight:400; text-wrap:balance; }
+h1 { font-size:clamp(34px,7vw,54px); line-height:1.1; letter-spacing:-.6px; margin:0 0 20px; }
+h2 { font-size:29px; line-height:1.2; margin:56px 0 12px; }
+h1 em, h2 em { color:var(--aink); }
+h3 { font-size:17px; line-height:1.4; font-weight:600; margin:28px 0 4px; }
+p { margin:0 0 16px; text-wrap:pretty; }
+.lede { font-size:20px; line-height:1.5; }
+.small { font-size:14px; line-height:1.5; color:var(--mute); }
+ul,ol { margin:0 0 16px; padding-left:22px; } li { margin:8px 0; }
+.card { background:var(--card); border-radius:24px; padding:20px; margin:28px 0; }
+.card > :last-child { margin-bottom:0; }
+.card h2, .card h3 { margin-top:0; }
+.btn { font:600 16px/1.3 "Plus Jakarta Sans",sans-serif; display:inline-flex; align-items:center; justify-content:center; text-align:center; min-height:52px; padding:12px 26px; border:0; border-radius:26px; background:var(--fill); color:var(--ink); text-decoration:none; cursor:pointer; }
+.btn.main { background:var(--acc); color:var(--afg); }
+.btn:active { transform:scale(.98); }
+.row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+table { width:100%; border-collapse:collapse; font-size:15px; line-height:1.4; margin:12px 0 16px; }
+caption { text-align:left; color:var(--mute); font-size:14px; padding-bottom:8px; }
+th,td { text-align:left; vertical-align:top; padding:10px 8px 10px 0; border-bottom:1px solid var(--rule); font-weight:400; }
+thead th { font-weight:600; } .num { text-align:right; padding-right:0; padding-left:8px; }
+details { margin:0 0 16px; } summary { cursor:pointer; font-weight:600; min-height:44px; display:list-item; padding:10px 0; }
+.crisis { border-left:4px solid var(--danger); border-radius:6px 24px 24px 6px; }
+.sources { font-size:14px; color:var(--mute); }
+.scroll { overflow-x:auto; }
+pre { background:var(--card); border-radius:16px; padding:16px; overflow-x:auto; font:13px/1.5 ui-monospace,Menlo,monospace; }
+footer { border-top:1px solid var(--rule); padding:24px 0 48px; font-size:14px; color:var(--mute); }
+footer nav { display:flex; flex-wrap:wrap; gap:4px 20px; } footer nav a { color:var(--soft); display:inline-flex; align-items:center; min-height:36px; }
