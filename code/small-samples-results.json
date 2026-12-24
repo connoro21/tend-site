@@ -1,0 +1,122 @@
+{
+ "seed": 20261224,
+ "weekdays": {
+  "4": {
+   "typical_gap": 1.5,
+   "gap_in_1_of_20": 2.25,
+   "gap_of_1_or_more": 91.6
+  },
+  "8": {
+   "typical_gap": 1.0,
+   "gap_in_1_of_20": 1.62,
+   "gap_of_1_or_more": 60.4
+  },
+  "12": {
+   "typical_gap": 0.83,
+   "gap_in_1_of_20": 1.33,
+   "gap_of_1_or_more": 32.5
+  },
+  "26": {
+   "typical_gap": 0.58,
+   "gap_in_1_of_20": 0.88,
+   "gap_of_1_or_more": 2.2
+  },
+  "52": {
+   "typical_gap": 0.4,
+   "gap_in_1_of_20": 0.63,
+   "gap_of_1_or_more": 0.0
+  }
+ },
+ "habit": {
+  "1": {
+   "by_days": {
+    "14": {
+     "looks_worse": 2.5,
+     "clear": 38.3
+    },
+    "28": {
+     "looks_worse": 0.3,
+     "clear": 68.3
+    },
+    "56": {
+     "looks_worse": 0.0,
+     "clear": 93.4
+    },
+    "90": {
+     "looks_worse": 0.0,
+     "clear": 99.4
+    }
+   },
+   "days_for_8_in_10": 38
+  },
+  "0.5": {
+   "by_days": {
+    "14": {
+     "looks_worse": 15.3,
+     "clear": 12.6
+    },
+    "28": {
+     "looks_worse": 8.7,
+     "clear": 22.0
+    },
+    "56": {
+     "looks_worse": 3.6,
+     "clear": 38.6
+    },
+    "90": {
+     "looks_worse": 1.1,
+     "clear": 58.1
+    }
+   },
+   "days_for_8_in_10": 150
+  },
+  "0.25": {
+   "by_days": {
+    "14": {
+     "looks_worse": 29.5,
+     "clear": 5.0
+    },
+    "28": {
+     "looks_worse": 24.6,
+     "clear": 8.2
+    },
+    "56": {
+     "looks_worse": 17.1,
+     "clear": 12.5
+    },
+    "90": {
+     "looks_worse": 12.8,
+     "clear": 18.1
+    }
+   },
+   "days_for_8_in_10": 616
+  },
+  "gap_chance_makes_1_time_in_20": {
+   "28": 0.79,
+   "56": 0.57,
+   "90": 0.44,
+   "150": 0.35
+  },
+  "half_point_with_carry_over_152_days_clear": 79.2
+ },
+ "gaps": {
+  "nothing missing": {
+   "days_written": 30.0,
+   "average_mood": 3.0,
+   "hard_days_percent": 30.0,
+   "typical_error": 0.0
+  },
+  "a third missing, any day": {
+   "days_written": 20.0,
+   "average_mood": 3.0,
+   "hard_days_percent": 29.9,
+   "typical_error": 0.09
+  },
+  "hard days missing more often": {
+   "days_written": 22.5,
+   "average_mood": 3.26,
+   "hard_days_percent": 16.0,
+   "typical_error": 0.26
+  }
+ }
+}

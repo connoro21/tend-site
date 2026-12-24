@@ -7,6 +7,9 @@
 <meta name="description" content="Tend is a private mood tracker and journal for iPhone. Ten-second daily check-ins, no account, no ads. Tend never receives your data.">
 <meta name="msvalidate.01" content="DCE65F956F7F61656E2FC7BAE46BEC25">
 <meta name="apple-itunes-app" content="app-id=6819057409">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://connoro21.github.io/tend-site/">
 <meta property="og:site_name" content="Tend">
@@ -31,6 +34,7 @@
  "applicationCategory": "HealthApplication",
  "url": "https://connoro21.github.io/tend-site/",
  "downloadUrl": "https://apps.apple.com/app/id6819057409",
+ "sameAs": "https://apps.apple.com/app/id6819057409",
  "image": "https://connoro21.github.io/tend-site/og.png",
  "author": {
   "@type": "Person",
@@ -54,7 +58,7 @@
    "name": "Is Tend private?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. There is no account, no ads and no analytics. Tend has no server and never receives your data; it is stored on your iPhone. The only network activity is links you tap and Apple's own checks for Tend Plus. An optional Face ID lock covers the app. Your iPhone's own backup and any file you export are outside Tend's control."
+    "text": "Yes. There is no account, no ads and no analytics. Tend has no server and never receives your data; it is stored on your iPhone. Tend itself goes online only for links you tap and Apple's own checks for Tend Plus. An optional Face ID lock covers the app. Your iPhone's own backup and any file you export are outside Tend's control."
    }
   },
   {
@@ -78,7 +82,15 @@
    "name": "How long until Tend shows patterns?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Patterns need many days of check-ins: usually several weeks of regular check-ins, and longer if you check in only a few times a week. Tend shows a pattern only when there are enough days on each side of a comparison, and until then it says there is not enough data yet."
+    "text": "Patterns need many days of check-ins: usually about three months of regular check-ins, and longer if you check in only a few times a week. Tend shows a pattern only when there are enough days on each side of a comparison, and until then it says there is not enough data yet."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Tend tell me when it doesn't know?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. When there are too few days on either side of a comparison, Tend shows no pattern and says it needs more days. With Tend Plus, each pattern it does show says how sure Tend is."
    }
   },
   {
@@ -86,7 +98,7 @@
    "name": "Is Tend free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is your first experiment. Tend Plus unlocks patterns and more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers. Payment is charged to your Apple Account, and you can cancel anytime in Settings."
+    "text": "Logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is your first experiment. Tend Plus shows the patterns Tend finds and lets you run more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers. Payment is charged to your Apple Account, and you can cancel anytime in Settings."
    }
   },
   {
@@ -95,6 +107,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "No. Tend is a wellness tool, not a clinician or a medical service. It does not diagnose or treat anything, and it describes what tends to go with better or harder days, never what causes them. If you are in crisis, call or text 988 (US)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which Tend is this?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Several unrelated apps are called Tend. This one is the mood tracker for iPhone made by Connor Otto. In the App Store, look for Tend: Mood Tracker & Journal."
    }
   },
   {
@@ -155,7 +175,7 @@
     display: inline-flex; align-items: center; justify-content: center;
   }
   .brand .mark svg { width: 26px; height: 26px; }
-  nav.top-links { display: flex; gap: 20px; font-size: 14px; font-weight: 600; }
+  nav.top-links { display: flex; gap: clamp(12px, 4vw, 20px); font-size: 14px; font-weight: 600; }
   nav.top-links a { text-decoration: none; color: var(--ink-soft); }
   nav.top-links a:hover { color: var(--accent-ink); }
 
@@ -213,14 +233,14 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16.5" cy="16" r="5.6" fill="#7E9A6F" fill-opacity=".45"/><path d="M7 20.5C6.4 17 7.4 14.2 9.6 12.4" fill="none" stroke="#7E9A6F" stroke-width="2.4" stroke-linecap="round"/><path d="M9.4 13.4C8.4 9.6 11 7.4 15 7.4 15.3 11.2 13.4 13.8 9.4 13.4Z" fill="#7E9A6F"/><path d="M7.4 16.6C5.5 17.2 3.4 16.2 2.6 13.9 4.9 13.3 7 14.2 7.4 16.6Z" fill="#7E9A6F"/><path d="M1.5 22C6.5 16.2 17.5 16.2 22.5 22Z" fill="#52684A"/></svg></span>
       Tend
     </a>
     <nav class="top-links">
+      <a href="guides.html">Guides</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
   </div>
 </header>
@@ -239,7 +259,7 @@
       <a class="btn secondary" href="support.html">See how it works</a>
     </div>
     <p class="note">No accounts. No ads. No analytics. Tend has no server and never receives your data.</p>
-    <p class="note">Choosing between apps? <a href="compare.html">Compare Tend with Daylio and Bearable</a>.</p>
+    <p class="note">Choosing between apps? <a href="compare.html">Compare Tend with Daylio, Bearable and How We Feel</a>.</p>
 
     <section class="features">
       <h2 class="eyebrow">What it does</h2>
@@ -278,23 +298,27 @@
         <li>All data lives in the app's own storage on your device.</li>
         <li>No analytics, no ad tracking, no third-party SDKs.</li>
         <li>HealthKit reads and writes happen on-device, between Tend and Health, and go nowhere else.</li>
-        <li>Tend has no server and never receives your data. Data moves only through Apple's StoreKit (for Tend Plus), links you choose to open, and your own iOS or iCloud backups. Links you open include this page and the 988 crisis line.</li>
+        <li>Tend has no server and never receives your data. Data moves only through Apple's StoreKit (for Tend Plus), links you choose to open, mood entries you let Tend save to Apple Health, what you say to Siri or to the keyboard's microphone, what you share or save yourself, and your own iOS or iCloud backups. Links you open include this page and the 988 crisis line.</li>
       </ul>
     </section>
     <section class="faq" id="faq">
       <h2>Frequently asked questions</h2>
       <h3>Is Tend private?</h3>
-      <p>Yes. There is no account, no ads and no analytics. Tend has no server and never receives your data; it is stored on your iPhone. The only network activity is links you tap and Apple's own checks for Tend Plus. An optional Face ID lock covers the app. Your iPhone's own backup and any file you export are outside Tend's control.</p>
+      <p>Yes. There is no account, no ads and no analytics. Tend has no server and never receives your data; it is stored on your iPhone. Tend itself goes online only for links you tap and Apple's own checks for Tend Plus. An optional Face ID lock covers the app. Your iPhone's own backup and any file you export are outside Tend's control.</p>
       <h3>Does Tend need an account?</h3>
       <p>No. There is nothing to sign up for and nothing to log in to.</p>
       <h3>What does Tend track?</h3>
       <p>A quick mood check-in (mood, energy, calm and focus, with an optional note) and a checklist from a library of 130+ items, such as sleep, movement, caffeine, daylight and time with people. You can add your own items. If you use Apple Health, Tend can optionally read things like steps and sleep.</p>
       <h3>How long until Tend shows patterns?</h3>
-      <p>Patterns need many days of check-ins: usually several weeks of regular check-ins, and longer if you check in only a few times a week. Tend shows a pattern only when there are enough days on each side of a comparison, and until then it says there is not enough data yet.</p>
+      <p>Patterns need many days of check-ins: usually about three months of regular check-ins, and longer if you check in only a few times a week. Tend shows a pattern only when there are enough days on each side of a comparison, and until then it says there is not enough data yet.</p>
+      <h3>Does Tend tell me when it doesn't know?</h3>
+      <p>Yes. When there are too few days on either side of a comparison, Tend shows no pattern and says it needs more days. With Tend Plus, each pattern it does show says how sure Tend is.</p>
       <h3>Is Tend free?</h3>
-      <p>Logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is your first experiment. Tend Plus unlocks patterns and more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers. Payment is charged to your Apple Account, and you can cancel anytime in Settings.</p>
+      <p>Logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is your first experiment. Tend Plus shows the patterns Tend finds and lets you run more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers. Payment is charged to your Apple Account, and you can cancel anytime in Settings.</p>
       <h3>Does Tend diagnose anything?</h3>
       <p>No. Tend is a wellness tool, not a clinician or a medical service. It does not diagnose or treat anything, and it describes what tends to go with better or harder days, never what causes them. If you are in crisis, call or text 988 (US).</p>
+      <h3>Which Tend is this?</h3>
+      <p>Several unrelated apps are called Tend. This one is the mood tracker for iPhone made by Connor Otto. In the App Store, look for <a href="https://apps.apple.com/app/id6819057409">Tend: Mood Tracker &amp; Journal</a>.</p>
       <h3>What do I need to use Tend?</h3>
       <p>An iPhone running iOS 18 or later. Tend is available on the App Store.</p>
     </section>
@@ -305,6 +329,7 @@
   <div class="wrap">
     <p>© 2026 Connor Otto. Tend is a wellness tool, not medical care.</p>
     <nav>
+      <a href="guides.html">All guides</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="terms.html">Terms of use</a>

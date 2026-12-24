@@ -19,8 +19,12 @@
 <meta property="og:image:alt" content="Eight coin-flip habits over 30 days. 3 in 4 people were shown a pattern that isn&#x27;t there.">
 <meta name="twitter:card" content="summary_large_image">
 <script src="false-patterns.js" defer></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/Newsreader-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="apple-itunes-app" content="app-id=6819057409">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
@@ -59,8 +63,8 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16.5" cy="16" r="5.6" fill="#7E9A6F" fill-opacity=".45"/><path d="M7 20.5C6.4 17 7.4 14.2 9.6 12.4" fill="none" stroke="#7E9A6F" stroke-width="2.4" stroke-linecap="round"/><path d="M9.4 13.4C8.4 9.6 11 7.4 15 7.4 15.3 11.2 13.4 13.8 9.4 13.4Z" fill="#7E9A6F"/><path d="M7.4 16.6C5.5 17.2 3.4 16.2 2.6 13.9 4.9 13.3 7 14.2 7.4 16.6Z" fill="#7E9A6F"/><path d="M1.5 22C6.5 16.2 17.5 16.2 22.5 22Z" fill="#52684A"/></svg>Tend</a>
-  <nav aria-label="Site"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16.5" cy="16" r="5.6" fill="#7E9A6F" fill-opacity=".45"/><path d="M7 20.5C6.4 17 7.4 14.2 9.6 12.4" fill="none" stroke="#7E9A6F" stroke-width="2.4" stroke-linecap="round"/><path d="M9.4 13.4C8.4 9.6 11 7.4 15 7.4 15.3 11.2 13.4 13.8 9.4 13.4Z" fill="#7E9A6F"/><path d="M7.4 16.6C5.5 17.2 3.4 16.2 2.6 13.9 4.9 13.3 7 14.2 7.4 16.6Z" fill="#7E9A6F"/><path d="M1.5 22C6.5 16.2 17.5 16.2 22.5 22Z" fill="#52684A"/></svg>Tend</a>
+  <nav aria-label="Site"><a href="guides.html">Guides</a><a href="support.html">Support</a></nav>
 </div></header>
 <main><div class="wrap">
 <h1>How often do habit apps find patterns that <em>aren't there?</em></h1>
@@ -113,7 +117,9 @@
   <li><strong>It counts only false alarms.</strong> A stricter rule also misses more real links, or finds them later. Here there was nothing real to miss.</li>
   <li><strong>It does not say that patterns in your own log are false.</strong> It says that a pattern needs more than a few days behind it.</li>
 </ul>
+<!-- SLOT tend-rate: Tend's own number goes here, only from the engine that ships, once its test is final. Until then keep the sentence below. -->
 <p><strong>Tend is not immune.</strong> It looks every day and tries more than one timing too. It corrects for that, but in my own simulations it has still shown people patterns that weren't real, and I am working on it. Its number is not on this page because the engine is still being tested. Until it is here, read this as a reason to question every tracker, mine included.</p>
+<!-- END SLOT tend-rate -->
 
 <h2>How it was done</h2>
 <p>Each made-up person has eight habits. Each habit is done or not by the flip of a fair coin, every day for 90 days. Mood is a random number from 1 to 5: 40% of days are a 3, 20% each a 2 or 4, and 10% each a 1 or 5. Nobody misses a day. Every evening each rule looks at all the days so far, and I noted the first day it showed anything.</p>
@@ -134,6 +140,7 @@ python3 false-patterns.py --habits 15 --seed 7</pre></details>
 <footer><div class="wrap">
   <p>© 2026 Connor Otto. Tend is a wellness tool, not medical care.</p>
   <nav aria-label="More">
+    <a href="guides.html">All guides</a>
     <a href="false-patterns.html">Patterns that aren't there</a>
     <a href="mood-and-energy-tracker.html">Mood and energy tracker</a>
     <a href="what-to-show-your-doctor.html">What to show your doctor</a>

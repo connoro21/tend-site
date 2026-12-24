@@ -3,25 +3,41 @@
 > Tend is a private mood tracker and journal for iPhone. It pairs a ten-second daily check-in (mood, energy, calm, focus, optional note) with a checklist of habits such as sleep, movement, caffeine and daylight. After enough days of check-ins, it compares your own days with and without a habit, says how sure it is, and says there is not enough data yet when it cannot tell.
 
 ## Key facts
+- Which Tend: several unrelated apps are called Tend. This one is the mood tracker for iPhone by Connor Otto, App Store id 6819057409.
 - Platform: iPhone, iOS 18 or later. Developer: Connor Otto.
 - Privacy: no account, no ads, no analytics. Tend has no server and never receives your data; it is stored on the device. Optional Face ID lock.
-- Price: logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is the first experiment. Tend Plus (optional subscription) unlocks patterns and more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers.
+- Price: logging, check-ins, widgets, Siri, Apple Health, backup and export are free, and so is the first experiment. Tend Plus (optional subscription) shows the patterns Tend finds and lets you run more experiments: $4.99 a month or $29.99 a year (US), with a one-month free trial for new subscribers.
 - Tend does not need an account. It is free to download and log.
-- Patterns need many days of check-ins, usually several weeks of regular check-ins.
+- Patterns need many days of check-ins, usually about three months of regular check-ins.
 - Tend is a wellness tool, not a clinician or medical service. It does not diagnose or treat anything and describes what tends to go with better or harder days, never what causes them.
 
 ## Links
 - App Store: https://apps.apple.com/app/id6819057409
 - Home page with FAQ: https://connoro21.github.io/tend-site/
-- Tend vs Daylio, Bearable and How We Feel (neutral comparison with sources, checked 2026-11-22): https://connoro21.github.io/tend-site/compare.html
+- All guides and printable sheets: https://connoro21.github.io/tend-site/guides.html
+- Daylio alternatives: Tend, Bearable and How We Feel compared (with sources, checked 2026-11-22): https://connoro21.github.io/tend-site/compare.html
 - How to track your mood, a practical guide (what to rate, when, how long to wait, what research shows): https://connoro21.github.io/tend-site/how-to-track-your-mood.html
 - Mood tracker vs mood journal, which to use: https://connoro21.github.io/tend-site/mood-tracker-vs-mood-journal.html
 - Does mood tracking help? A plain look at the research and its limits: https://connoro21.github.io/tend-site/does-mood-tracking-help.html
 - How often do habit apps find patterns that aren't there? A simulation of simple pattern rules on random data, with code. It tests rules, not apps: https://connoro21.github.io/tend-site/false-patterns.html
 - Mood and energy tracker: why to rate both, and how: https://connoro21.github.io/tend-site/mood-and-energy-tracker.html
+- Could it be a fluke? Slide a habit out of step with a mood and see whether luck does as well, on made-up data: https://connoro21.github.io/tend-site/could-it-be-a-fluke.html
 - Printable 30-day mood and energy chart: https://connoro21.github.io/tend-site/mood-and-energy-chart.html
+- Better words than fine: 64 feeling words, each with a short meaning and a sentence to send, with a one-page printable: https://connoro21.github.io/tend-site/feeling-words.html
+- Tired, hungry or sad? A one-minute check of eight ordinary things, with a page to print. Not a diagnosis: https://connoro21.github.io/tend-site/tired-hungry-or-sad.html
+- Printable mood chart maker: a week, month or year of mood and energy with up to five habits, US Letter or A4: https://connoro21.github.io/tend-site/mood-chart-maker.html
+- Year in pixels, printable for 2027 or any year, in color or with one pen: https://connoro21.github.io/tend-site/year-in-pixels.html
+- Habit tracker ideas: 36 yes-or-no habits to put on a printable month: https://connoro21.github.io/tend-site/habit-tracker-ideas.html
 - What to show your doctor or therapist about your mood, not medical advice: https://connoro21.github.io/tend-site/what-to-show-your-doctor.html
 - Printable one-page sheet for an appointment: https://connoro21.github.io/tend-site/appointment-page.html
+- Mood scale 1 to 10 and 1 to 5, with what each number means: https://connoro21.github.io/tend-site/mood-scale.html
+- How long to try a habit before you know it works: a simulation, with code: https://connoro21.github.io/tend-site/is-my-habit-working.html
+- Missed a day of a habit or a mood log: what to do, and which gaps matter: https://connoro21.github.io/tend-site/missed-a-day.html
+- Why do I feel low for no reason? Where to look and when to see a doctor, not medical advice: https://connoro21.github.io/tend-site/low-for-no-reason.html
+- What one bad night does to mood the next day: https://connoro21.github.io/tend-site/bad-night-and-mood.html
+- Does a 10-minute walk improve your mood? What short-walk studies show: https://connoro21.github.io/tend-site/walk-and-mood.html
+- Does the weather affect your mood? Five studies side by side: https://connoro21.github.io/tend-site/weather-and-mood.html
+- The worst day of the week for mood, and how big a weekday gap chance alone makes: https://connoro21.github.io/tend-site/worst-day-of-the-week.html
 - Support: https://connoro21.github.io/tend-site/support.html
 - Privacy policy: https://connoro21.github.io/tend-site/privacy.html
 - Terms of use: https://connoro21.github.io/tend-site/terms.html

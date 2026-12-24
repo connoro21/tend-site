@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Could It Be a Fluke? Slide It and See | Tend</title>
+<meta name="description" content="Mood looked better on the days with a walk. Slide the walks out of step and see if the gap survives. A small test for any pattern in your habits, made to play with.">
+<link rel="canonical" href="https://connoro21.github.io/tend-site/could-it-be-a-fluke.html">
+<meta name="theme-color" content="#EFE7D6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100F0D" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tend">
+<meta property="og:title" content="Could it be a fluke?">
+<meta property="og:description" content="Mood looked better on the days with a walk. Slide the walks out of step and see if the gap survives.">
+<meta property="og:url" content="https://connoro21.github.io/tend-site/could-it-be-a-fluke.html">
+<meta property="og:image" content="https://connoro21.github.io/tend-site/og-fluke.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Weeks of mood as dots on hills, a row of walks under them, and the words: Could it be a fluke?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Newsreader-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/PlusJakartaSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="apple-itunes-app" content="app-id=6819057409">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+<script src="could-it-be-a-fluke.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Could it be a fluke? Slide it and see",
+ "datePublished": "2026-12-24",
+ "mainEntityOfPage": "https://connoro21.github.io/tend-site/could-it-be-a-fluke.html",
+ "image": "https://connoro21.github.io/tend-site/og-fluke.png",
+ "author": { "@type": "Person", "name": "Connor Otto" },
+ "publisher": { "@type": "Organization", "name": "Tend", "url": "https://connoro21.github.io/tend-site/" }
+}
+</script>
+<style>
+#toy{padding:20px;overflow:hidden}#toy canvas{display:block;width:100%}
+#toy .lab{font-weight:600;margin:0 0 8px;line-height:1.4}
+#slide{display:block;border-radius:20px;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline-offset:3px}#slide:active{cursor:grabbing}
+#where{margin:8px 0 20px;line-height:1.45}#where span{font-variant-numeric:tabular-nums;color:var(--soft);font-size:15px;margin-left:6px}
+.side{margin:0 0 14px}.side div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;line-height:1.45}.side small{font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums}
+.side b{display:block;height:12px;border-radius:6px;background:var(--fill);margin-top:6px}.side i{display:block;height:12px;border-radius:6px;min-width:12px;background:var(--aink)}.side i.no{background:none;border:2px solid var(--mute)}
+#heap{margin-top:22px}.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin:4px 0 14px}
+#say{min-height:5em;margin:0 0 8px;line-height:1.5}#ask{min-height:52px}#ask[hidden]{display:none}#told{margin:0 0 16px;font-weight:600}#told:empty{display:none}
+#toy .row .btn{flex:1 1 auto}@media(min-width:600px){#toy{padding:28px}#say{min-height:3.2em}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="16.5" cy="16" r="5.6" fill="#7E9A6F" fill-opacity=".45"/><path d="M7 20.5C6.4 17 7.4 14.2 9.6 12.4" fill="none" stroke="#7E9A6F" stroke-width="2.4" stroke-linecap="round"/><path d="M9.4 13.4C8.4 9.6 11 7.4 15 7.4 15.3 11.2 13.4 13.8 9.4 13.4Z" fill="#7E9A6F"/><path d="M7.4 16.6C5.5 17.2 3.4 16.2 2.6 13.9 4.9 13.3 7 14.2 7.4 16.6Z" fill="#7E9A6F"/><path d="M1.5 22C6.5 16.2 17.5 16.2 22.5 22Z" fill="#52684A"/></svg>Tend</a>
+  <nav aria-label="Site"><a href="guides.html">Guides</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Could it be a <em>fluke?</em></h1>
+<p class="lede">Here are 60 days of a person who doesn't exist. Their mood was good or great more often on the days they took a walk. Before they believe it, there is a simple thing to try: slide the walks out of step.</p>
+
+<section class="card" id="toy" aria-label="Slide the walks">
+  <p class="lab">Mood, day by day. Higher is better, and filled means a walk that day.</p>
+  <div id="slide" role="slider" tabindex="0" aria-label="Walks" aria-valuemin="-30" aria-valuemax="30" aria-valuenow="0" aria-valuetext="lined up"><canvas id="rows" height="178" aria-hidden="true"></canvas></div>
+  <p id="where"><strong>Walks</strong><span id="place">lined up</span></p>
+  <p class="lab">Good or great</p>
+  <div class="side"><div>Days with a walk <small id="n1"></small></div><b><i id="b1"></i></b></div>
+  <div class="side"><div>Days without one <small id="n2"></small></div><b><i class="no" id="b2"></i></b></div>
+  <canvas id="heap" height="108" aria-hidden="true"></canvas>
+  <div class="ends" aria-hidden="true"><span>No gap</span><span>Wide gap</span></div>
+  <p id="say" aria-live="polite">This is how the days really lined up. Each position you try leaves a dot.</p>
+  <p id="told" aria-live="polite"></p>
+  <div class="row"><button class="btn main" id="all" type="button">Try every position</button></div>
+  <div class="row" id="ask" hidden><button class="btn" id="real" type="button">I think it's a real link</button><button class="btn" id="luck" type="button">I think it's luck</button></div>
+  <p class="small" style="margin:16px 0 0">The picture shows the latest days that fit your screen. The counts use all 60.</p>
+  <noscript><p>The sliding needs JavaScript. The idea doesn't: the rest of the page explains it.</p></noscript>
+</section>
+
+<h2>Why sliding works</h2>
+<p>Sliding keeps everything about the two rows. The same number of walks, the same good days, the same good stretches and bad ones. Only one thing changes: which day meets which.</p>
+<p>So in every other position, the walks have next to nothing to do with the mood they stand under. If many of them show a gap as wide as the real one, the real one is nothing special. If almost none do, luck is a poorer explanation.</p>
+<p>Being one or two days out of step doesn't count as a try. A good spell lasts, so yesterday's mood is a lot like today's.</p>
+
+<h2>It gets fooled too</h2>
+<p>I made people like the ones above and kept only those with a gap of 20 points or more (say, 60% good days with a walk and 40% without), because that is when anyone would start to wonder. I went on until I had 10,000. Half of them have a link built in. For the other half, the mood never looks at the walks.</p>
+<div class="scroll"><table><caption>What sliding said about 10,000 made-up people with a wide gap. The real position counts as one of the tries.</caption>
+<thead><tr><th scope="col">Positions with a gap as wide</th><th scope="col" class="num">People</th><th scope="col" class="num">Had a real link</th></tr></thead>
+<tbody><tr><th scope="row">1 in 20 or fewer (it passes)</th><td class="num">4,762</td><td class="num">76 in 100</td></tr><tr><th scope="row">Up to 1 in 5</th><td class="num">4,581</td><td class="num">27 in 100</td></tr><tr><th scope="row">More than 1 in 5</th><td class="num">657</td><td class="num">18 in 100</td></tr></tbody></table></div>
+<p>So sliding is worth something: people who pass are far more often right. The exact numbers depend on half of them having a link, which I chose. In real life nobody knows that share.</p>
+<p><strong>And of the people with only luck, 23% still passed.</strong> Take people as they come, with no link and no picking, and only 3% pass. But I had already picked out the ones with a wide gap, and choosing the striking cases is exactly how a fluke gets to you. Any app that shows you its best finds has done the same, mine included.</p>
+<p>So passing means "less likely to be luck". It never means "true".</p>
+
+<h2>What it can't see</h2>
+<ul>
+  <li><strong>Weekends.</strong> If you walk on Saturdays and Saturdays are good anyway, the gap can hold up without the walk doing anything.</li>
+  <li><strong>Slow changes.</strong> Start walking in spring, feel better by summer, and both rows climb together.</li>
+  <li><strong>Which came first.</strong> Maybe a good mood gets you out of the door.</li>
+</ul>
+
+<h2>Try it on paper</h2>
+<p>You want at least 30 days, with ten or more on each side.</p>
+<ol>
+  <li>Write your moods in a row, one a day. On a separate strip, at the same spacing, put a dot for each day with the habit.</li>
+  <li>Work out the gap: the share of good days with the habit, minus the share without it. Say 65% and 22%: a gap of 43 points.</li>
+  <li>Slide the strip along, three days at first, and carry the end around to the start. Work out the gap again, ignoring which side is ahead. Go on, one day at a time, until you are three days from where you began.</li>
+</ol>
+<p>Count the positions with a gap as wide as the real one, and add one for the real one. If that is 1 in 20 or fewer of them all, luck is less likely.</p>
+
+<h2>Who made this</h2>
+<p>I'm Connor Otto. I make <a href="./">Tend</a>, a private mood and habit tracker for iPhone that says when it doesn't know. The people on this page are made up by your own browser. Nothing is stored and nothing is sent. The code, with the run behind the table, is one file: <a href="could-it-be-a-fluke.js">could-it-be-a-fluke.js</a>. If you find a mistake, <a href="support.html">tell me</a>.</p>
+<p>Next: <a href="false-patterns.html">how often do habit apps find patterns that aren't there?</a></p>
+</div></main>
+<footer><div class="wrap">
+  <p>© 2026 Connor Otto. Tend is a wellness tool, not medical care.</p>
+  <nav aria-label="More">
+    <a href="false-patterns.html">Patterns that aren't there</a>
+    <a href="mood-and-energy-tracker.html">Mood and energy tracker</a>
+    <a href="what-to-show-your-doctor.html">What to show your doctor</a>
+    <a href="how-to-track-your-mood.html">How to track your mood</a>
+    <a href="compare.html">Tend compared with other apps</a>
+    <a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a>
+    <a href="privacy.html#consumer-health-data">Consumer Health Data Privacy Policy</a>
+    <a href="mailto:cmotto11@yahoo.com">cmotto11@yahoo.com</a>
+  </nav>
+</div></footer>
+</body>
+</html>

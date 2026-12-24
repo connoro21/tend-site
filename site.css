@@ -1,36 +1,51 @@
-/* Shared by the 1.3-look pages. Colors: Cream (light) and Coal (dark), from the app. */
+/* Shared by the 1.3-look pages. Colors: Cream (light) and Coal (dark), from the app.
+   Every page gets the land at its top and its content on a sheet over it, from header.top and main alone.
+   For pages to use: .card .btn(.main) .row .lede .small .crisis .sources .scroll, details, table. */
 @font-face { font-family:"Newsreader"; font-weight:400; font-style:normal; font-display:swap; src:url("fonts/Newsreader-Regular.woff2") format("woff2"); }
 @font-face { font-family:"Newsreader"; font-weight:400; font-style:italic; font-display:swap; src:url("fonts/Newsreader-Italic.woff2") format("woff2"); }
 @font-face { font-family:"Plus Jakarta Sans"; font-weight:400; font-style:normal; font-display:swap; src:url("fonts/PlusJakartaSans-Regular.woff2") format("woff2"); }
 @font-face { font-family:"Plus Jakarta Sans"; font-weight:600; font-style:normal; font-display:swap; src:url("fonts/PlusJakartaSans-SemiBold.woff2") format("woff2"); }
+/* The fonts a phone already has, sized like ours, so that no line moves when ours arrive. */
+@font-face { font-family:"Newsreader Wait"; font-style:normal; src:local("Georgia"),local("Gelasio"); size-adjust:93.3%; ascent-override:78.8%; descent-override:28.4%; line-gap-override:0%; }
+@font-face { font-family:"Newsreader Wait"; font-style:italic; src:local("Georgia Italic"),local("Georgia-Italic"),local("Gelasio Italic"); size-adjust:83.6%; ascent-override:87.9%; descent-override:31.7%; line-gap-override:0%; }
+@font-face { font-family:"Newsreader Wait Times"; src:local("Times New Roman"),local("Liberation Serif"); size-adjust:101.9%; ascent-override:72.1%; descent-override:26%; line-gap-override:0%; }
+@font-face { font-family:"Jakarta Wait"; font-weight:400; src:local("Arial"),local("Liberation Sans"); size-adjust:104.6%; ascent-override:99.3%; descent-override:21.2%; line-gap-override:0%; }
+@font-face { font-family:"Jakarta Wait"; font-weight:600; src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"); size-adjust:99.8%; ascent-override:104%; descent-override:22.2%; line-gap-override:0%; }
 :root {
+  --serif:"Newsreader","Newsreader Wait","Newsreader Wait Times",Georgia,serif;
+  --sans:"Plus Jakarta Sans","Jakarta Wait",-apple-system,BlinkMacSystemFont,sans-serif;
   color-scheme: light dark;
   --paper:#EFE7D6; --card:#FEF7EB; --ink:#262321; --soft:#595249; --mute:#6B635B;
   --acc:#7E9A6F; --accs:#DCE3D5; --afg:#161512; --aink:#52684A;
   --rule:rgba(38,35,33,.12); --fill:rgba(38,35,33,.07);
-  --sky:#DDDCC4; --hill2:#E1E1CD; --hill1:#D0D5BD; --danger:#C0392B;
+  --sky:#DDDBC6; --low:#F7F0E2; --hill2:#E4E2D0; --hill1:#D3D6C0; --danger:#C0392B;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --paper:#100F0D; --card:#24211C; --ink:#EFE9DC; --soft:#A89E8A; --mute:#90897B;
     --acc:#88A57A; --accs:#2C3227; --afg:#161512; --aink:#A3BF95;
     --rule:rgba(239,233,220,.14); --fill:rgba(239,233,220,.10);
-    --sky:#191B15; --hill2:#1C2019; --hill1:#262D22; --danger:#E5776A;
+    --sky:#1C1E18; --low:#1B1915; --hill2:#2C2F25; --hill1:#3C4333; --danger:#E5776A;
   }
 }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
-body { margin:0; background:var(--paper); color:var(--ink); font:400 17px/1.6 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif; -webkit-font-smoothing:antialiased; overflow-wrap:break-word; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; overflow-wrap:break-word; }
 a { color:var(--aink); text-underline-offset:3px; }
 :focus-visible { outline:3px solid var(--aink); outline-offset:3px; }
 .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
-header.top { padding:16px 0; }
+header.top { position:relative; isolation:isolate; padding:16px 0 104px; background:linear-gradient(var(--sky),var(--low)); }
+/* The app's two hills (LandHill), drawn 375 wide and stretched. */
+header.top::before, header.top::after { content:""; position:absolute; z-index:-1; inset:auto 0 0; height:112px; background:var(--hill2);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 375 112' preserveAspectRatio='none'%3E%3Cpath d='M0 32C80 8 170 13 240 29S350 37 375 22V112H0z'/%3E%3C/svg%3E") 0 0/100% 100%; mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 375 112' preserveAspectRatio='none'%3E%3Cpath d='M0 32C80 8 170 13 240 29S350 37 375 22V112H0z'/%3E%3C/svg%3E") 0 0/100% 100%; }
+header.top::after { background:var(--hill1);
+  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 375 112' preserveAspectRatio='none'%3E%3Cpath d='M0 53C100 67 190 38 375 54V112H0z'/%3E%3C/svg%3E"); mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 375 112' preserveAspectRatio='none'%3E%3Cpath d='M0 53C100 67 190 38 375 54V112H0z'/%3E%3C/svg%3E"); }
 header.top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; }
 .brand { display:flex; align-items:center; gap:10px; font-weight:600; text-decoration:none; color:var(--ink); min-height:44px; }
 .brand svg { width:28px; height:28px; }
-header.top nav a { color:var(--soft); text-decoration:none; font-size:15px; display:inline-flex; align-items:center; min-height:44px; margin-left:18px; }
-main { padding:36px 0 56px; }
-h1,h2 { font-family:"Newsreader",Georgia,serif; font-weight:400; text-wrap:balance; }
+header.top nav a { color:var(--ink); text-decoration:none; font-size:15px; display:inline-flex; align-items:center; min-height:44px; margin-left:18px; }
+main { position:relative; margin-top:-32px; padding:40px 0 56px; background:var(--paper); border-radius:32px 32px 0 0; }
+h1,h2 { font-family:var(--serif); font-weight:400; text-wrap:balance; }
 h1 { font-size:clamp(34px,7vw,54px); line-height:1.1; letter-spacing:-.6px; margin:0 0 20px; }
 h2 { font-size:29px; line-height:1.2; margin:56px 0 12px; }
 h1 em, h2 em { color:var(--aink); }
@@ -42,7 +57,7 @@ ul,ol { margin:0 0 16px; padding-left:22px; } li { margin:8px 0; }
 .card { background:var(--card); border-radius:24px; padding:20px; margin:28px 0; }
 .card > :last-child { margin-bottom:0; }
 .card h2, .card h3 { margin-top:0; }
-.btn { font:600 16px/1.3 "Plus Jakarta Sans",sans-serif; display:inline-flex; align-items:center; justify-content:center; text-align:center; min-height:52px; padding:12px 26px; border:0; border-radius:26px; background:var(--fill); color:var(--ink); text-decoration:none; cursor:pointer; }
+.btn { font:600 16px/1.3 var(--sans); display:inline-flex; align-items:center; justify-content:center; text-align:center; min-height:52px; padding:12px 26px; border:0; border-radius:26px; background:var(--fill); color:var(--ink); text-decoration:none; cursor:pointer; }
 .btn.main { background:var(--acc); color:var(--afg); }
 .btn:active { transform:scale(.98); }
 .row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
@@ -57,3 +72,5 @@ details { margin:0 0 16px; } summary { cursor:pointer; font-weight:600; min-heig
 pre { background:var(--card); border-radius:16px; padding:16px; overflow-x:auto; font:13px/1.5 ui-monospace,Menlo,monospace; }
 footer { border-top:1px solid var(--rule); padding:24px 0 48px; font-size:14px; color:var(--mute); }
 footer nav { display:flex; flex-wrap:wrap; gap:4px 20px; } footer nav a { color:var(--soft); display:inline-flex; align-items:center; min-height:36px; }
+@media (forced-colors:active) { .btn { border:1px solid; } }
+@media print { header.top::before, header.top::after { display:none; } main { margin-top:0; } }
